@@ -1,6 +1,16 @@
 <img src="assets/profile-card.svg" alt="Victor Gabriele De Matteis" width="100%">
 
 
+### [MultiBody-MultiDomain](https://github.com/ViDem02/MultiBody-MultiDomain) — Turning moving machines into equations.
+
+Modelled how mechanical and electrical parts move and push on each other, starting from a hand-drawn sketch and ending with the equations a computer can simulate. The models are a crank mechanism with joints and a spring, and a vibration sensor that reads the motion of a mass through a capacitor.
+
+<a href="https://github.com/ViDem02/MultiBody-MultiDomain">
+  <img src="assets/multibody-multidomain.svg" alt="MultiBody-MultiDomain — a crank drives a sliding yoke against a spring, next to the same mechanism drawn as a graph of bodies and joints" width="760" />
+</a>
+
+<sub>Multibody dynamics · Multidomain modelling · Linear graphs · MATLAB Symbolic Math</sub>
+
 ### [MCAV](https://github.com/ViDem02/MCAV) — Making autonomous flight more reliable.
 
 Designed and tested control strategies for an autonomous quadrotor, exploring how a flying robot can remain stable and respect constraints when conditions change.
