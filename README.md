@@ -1,79 +1,79 @@
 <img src="assets/profile-card.svg" alt="Victor Gabriele De Matteis" width="100%">
 
 
-### [MultiBody-MultiDomain](https://github.com/ViDem02/MultiBody-MultiDomain) — Turning moving machines into equations.
+### [MultiBody-MultiDomain](https://github.com/victorgabrieledematteis/MultiBody-MultiDomain) — Turning moving machines into equations.
 
 Modelled how mechanical and electrical parts move and push on each other, starting from a hand-drawn sketch and ending with the equations a computer can simulate. The models are a crank mechanism with joints and a spring, and a vibration sensor that reads the motion of a mass through a capacitor.
 
-<a href="https://github.com/ViDem02/MultiBody-MultiDomain">
+<a href="https://github.com/victorgabrieledematteis/MultiBody-MultiDomain">
   <img src="assets/multibody-multidomain.svg" alt="MultiBody-MultiDomain — a crank drives a sliding yoke against a spring, next to the same mechanism drawn as a graph of bodies and joints" width="760" />
 </a>
 
 <sub>Multibody dynamics · Multidomain modelling · Linear graphs · MATLAB Symbolic Math</sub>
 
-### [MCAV](https://github.com/ViDem02/MCAV) — Making autonomous flight more reliable.
+### [MCAV](https://github.com/victorgabrieledematteis/MCAV) — Making autonomous flight more reliable.
 
 Designed and tested control strategies for an autonomous quadrotor, exploring how a flying robot can remain stable and respect constraints when conditions change.
 
-<a href="https://github.com/ViDem02/MCAV">
+<a href="https://github.com/victorgabrieledematteis/MCAV">
   <img src="assets/mcav.svg" alt="MCAV — a quadrotor climbs onto an elevated circular reference and keeps orbiting while its tracking error decays" width="760" />
 </a>
 
 <sub>Autonomous systems · Control theory · Python · MuJoCo</sub>
 
-### [Two-Tank LMI Control](https://github.com/ViDem02/LMI_PROJECT) — Speeding up a slow process without asking the impossible of its valves.
+### [Two-Tank LMI Control](https://github.com/victorgabrieledematteis/LMI_PROJECT) — Speeding up a slow process without asking the impossible of its valves.
 
 State-feedback and observer design for two water tanks in cascade, using Linear Matrix Inequalities. The chosen controller settles about **7× faster** than the open loop while every valve command stays between fully shut and fully open, and an observer rebuilds the level of tank 1 when its sensor fails.
 
-<a href="https://github.com/ViDem02/LMI_PROJECT">
+<a href="https://github.com/victorgabrieledematteis/LMI_PROJECT">
   <img src="assets/lmi-tanks.svg" alt="Two-tank cascade — both levels converge to the setpoint while an observer reconstructs the level of tank 1" width="760" />
 </a>
 
 <sub>Convex optimisation · State observers · MATLAB · YALMIP · MOSEK</sub>
 
-### [PerceptionPipeline](https://github.com/ViDem02/PerceptionPipeline) — Helping a race car understand its surroundings.
+### [PerceptionPipeline](https://github.com/victorgabrieledematteis/PerceptionPipeline) — Helping a race car understand its surroundings.
 
 A C++ perception system for driverless racing. It turns LiDAR data into an understanding of the track, estimates vehicle motion, and helps plan where the car should go next.
 
-<a href="https://github.com/ViDem02/PerceptionPipeline">
+<a href="https://github.com/victorgabrieledematteis/PerceptionPipeline">
   <img src="assets/perception-pipeline.svg" alt="PerceptionPipeline — cones inside the LiDAR range are detected and the planned path is drawn ahead of the car" width="760" />
 </a>
 
 <sub>Robotics · Computer vision · C++ · LiDAR</sub>
 
-### [CONCAST Optimisation](https://github.com/ViDem02/CONCAST-optimisation) — Smarter decisions for industrial energy use.
+### [CONCAST Optimisation](https://github.com/victorgabrieledematteis/CONCAST-optimisation) — Smarter decisions for industrial energy use.
 
 Explored how industrial processes and energy demand can be modelled and scheduled more efficiently, combining numerical optimisation with simulation and web-based tools.
 
-<a href="https://github.com/ViDem02/CONCAST-optimisation">
+<a href="https://github.com/victorgabrieledematteis/CONCAST-optimisation">
   <img src="assets/concast-day.svg" alt="CONCAST Optimisation — daily schedule" width="760" />
 </a>
 
-<a href="https://github.com/ViDem02/concast-dashboard-main">
+<a href="https://github.com/victorgabrieledematteis/concast-dashboard-main">
   <img src="assets/concast-milp.svg" alt="CONCAST dashboard — MILP scheduling preview" width="760" />
 </a>
 
-**Repositories:** [CONCAST-optimisation](https://github.com/ViDem02/CONCAST-optimisation) (optimisation and simulation) · [concast-dashboard-main](https://github.com/ViDem02/concast-dashboard-main) (web dashboard)
+**Repositories:** [CONCAST-optimisation](https://github.com/victorgabrieledematteis/CONCAST-optimisation) (optimisation and simulation) · [concast-dashboard-main](https://github.com/victorgabrieledematteis/concast-dashboard-main) (web dashboard)
 
 <sub>Industrial optimisation · Python · Data analysis · Django / React</sub>
 
-### [Secure Offline Translator](https://github.com/ViDem02/SecureOfflineTranslator) — Built to translate. Not to transmit.
+### [Secure Offline Translator](https://github.com/victorgabrieledematteis/SecureOfflineTranslator) — Built to translate. Not to transmit.
 
 A native macOS app for AI-powered technical translation, designed to keep sensitive text **on the user's computer** rather than sending it to a cloud service.
 
 It runs its language model locally, checks model integrity, and uses a macOS App Sandbox configuration **without network entitlements**. The interface also shows whether the required sandbox is active. It's an exploration of a simple question: *Can modern AI be useful without giving it unrestricted access to your data?*
 
-<a href="https://github.com/ViDem02/SecureOfflineTranslator">
+<a href="https://github.com/victorgabrieledematteis/SecureOfflineTranslator">
   <img src="assets/secure-offline-translator.svg" alt="Secure Offline Translator — text is translated by an on-device model while a network request is blocked" width="760" />
 </a>
 
 <sub>C++20 · Qt 6 · llama.cpp · Apple Metal · macOS App Sandbox</sub>
 
-### [DataGatherer](https://github.com/ViDem02/DataGatherer) — Screenshots in. Structured data out.
+### [DataGatherer](https://github.com/victorgabrieledematteis/DataGatherer) — Screenshots in. Structured data out.
 
 A full-stack tool that turns collections of post screenshots into a user × hashtag dataset: crop once, let OCR read, confirm, export.
 
-<a href="https://github.com/ViDem02/DataGatherer">
+<a href="https://github.com/victorgabrieledematteis/DataGatherer">
   <img src="assets/datagatherer.svg" alt="DataGatherer — screenshots flowing through crop and OCR into a user × hashtag matrix" width="760" />
 </a>
 
@@ -89,4 +89,4 @@ I care about the entire journey from **idea → implementation → validation** 
 
 ---
 
-[**LinkedIn**](https://www.linkedin.com/in/vidmtt02/) · [**Explore all repositories**](https://github.com/ViDem02?tab=repositories)
+[**LinkedIn**](https://www.linkedin.com/in/vidmtt02/) · [**Explore all repositories**](https://github.com/victorgabrieledematteis?tab=repositories)
